@@ -10,3 +10,4 @@ RRP is registered as the 2nd to last resource pack in the list, just above vanil
 vanilla assets, but not modded ones.
 
 ## Getting started
+https://github.com/Devan-Kerman/RRP/wiki/Adding-Resources
