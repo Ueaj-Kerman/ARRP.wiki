@@ -2,7 +2,7 @@ Assets and data are both resources, these are the things you put in your (guess 
 
 adding a resource
 ```java
-net.devtech.rrp.api.RuntimeResourcePack.INSTANCE.addXXX();
+INSTANCE.addXXX();
 ```
 the RuntimeResourcePack has all the methods you need for creating assets on the fly, all the methods there are documented, but I will provide a few examples
 
