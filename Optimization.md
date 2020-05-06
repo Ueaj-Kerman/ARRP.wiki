@@ -6,7 +6,7 @@ RRP adds an entry point that allows mods to pre-generate their assets **before**
 ```json5
 "entrypoints": {
    // your other entrypoints
-   "rrp_pre": [
+   "rrp:pregen": [
       "the.fully.qualified.name.of.your.Class"
    ]
 }
