@@ -43,7 +43,7 @@ public MyMod implements ModInitializer {
 		                                         .name("minecraft:diamond"))
 		                                  .condition(condition("minecraft:survives_explosion")))
 		);
-      RRPCallback.EVENT.register(a -> a.add(0, RESOURCE_PACK)); // MAKE SURE TO REGISTER YOUR PACK!!!
+      RRPCallback.EVENT.register(a -> a.add(1, RESOURCE_PACK)); // MAKE SURE TO REGISTER YOUR PACK!!!
    }
 }
 ```
