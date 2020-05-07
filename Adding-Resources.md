@@ -6,6 +6,17 @@ INSTANCE.addXXX();
 ```
 the RuntimeResourcePack has all the methods you need for creating assets on the fly, all the methods there are documented, but I will provide a few examples
 
+## Creating builders
+ARRP has builders for many of the jsons in minecraft, there are static methods to make your code a bit less verbose, but you can use the constructors directly
+
+Animation mcmeta: `import static net.devtech.arrp.json.animation.JAnimation.*`
+BlockState jsons: `import static net.devtech.arrp.json.blockstate.JState.*`
+Lang Jsons:       `import static net.devtech.arrp.json.lang.JLang.*`
+Loot table jsons: `import static net.devtech.arrp.json.loot.JLootTable.*`
+Block/ItemModels: `import static net.devtech.arrp.json.models.JModel.*`
+Tag jsons:        `import static net.devtech.arrp.json.tags.JTags.*`
+
+
 ```java
 public MyMod implements ModInitializer {
    public static final RuntimeResourcePack RESOURCE_PACK = RuntimeResourcePack.create("mymod:test");
