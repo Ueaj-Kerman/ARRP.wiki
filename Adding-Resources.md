@@ -48,6 +48,21 @@ public MyMod implements ModInitializer {
 }
 ```
 
+Example:
+```json
+{
+  "variants": {
+    "": {
+      "model": "minecraft:block/acacia_planks"
+    }
+  }
+}
+```
+is
+```java
+RuntimeResourcePack#addBlockState(JState.state(JState.variant(JState.model("minecraft:block/acacia_planks")))
+```
+
 RRP works in conjunction with regular old resource packs of course, so you can choose to autogenerate some resources, and make the rest normal resources, you don't have to generate that texture, you just have to make sure it's in the right directory.
 
 RRP doesn't support every possible json *yet*, there are builders to help with a few, but the rest you can use
