@@ -1,3 +1,6 @@
+https://github.com/Devan-Kerman/Unnamed/blob/1f4127f485e5a8b821de472faf8c023041f99089/src/main/java/net/devtech/unnamed/util/resource/ResourceGenerateable.java#L28
+https://github.com/Devan-Kerman/Unnamed/blob/master/src/main/java/net/devtech/unnamed/registry/UItems.java
+
 ```json
 {
   "variants": {
